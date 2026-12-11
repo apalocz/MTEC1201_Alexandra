@@ -1,5 +1,3 @@
 # MTEC1201_Alexandra
 
-Class Repository
-
-This is an example.
+This is an example respository for MTEc 1201
