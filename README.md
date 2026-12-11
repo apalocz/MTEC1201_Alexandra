@@ -1,3 +1,3 @@
 # MTEC1201_Alexandra
 
-This is an example respository for MTEc 1201
+This is an example respository for MTEC 1201
